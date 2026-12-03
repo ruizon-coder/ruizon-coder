@@ -40,26 +40,6 @@ Trabajo con **inteligencia artificial como herramienta de desarrollo** (*AI-assi
 | **Herramientas** | Git · GitHub · XAMPP · Composer · VS Code |
 | **IA** | Desarrollo asistido con IA (Claude y otras herramientas) |
 
-## 🚀 Proyecto destacado
-
-### 📦 Sistema de Control de Inventario — Colegio Cardenal Cushing
-
-Aplicación web para registrar y controlar los bienes de un colegio: qué hay, cuánto hay y dónde está.
-
-<p align="center">
-  <img src="assets/inventario-cardenal.png" alt="Sistema de Control de Inventario" width="85%">
-</p>
-
-- 🔐 Inicio de sesión con carnet de identidad y control de acceso por roles.
-- 📋 Inventario con fotografías, ubicaciones y cantidades.
-- 🔎 Buscador y exportación a **Excel** y **PDF** con formato institucional.
-- 🔄 Registro de altas y bajas con responsable, motivo y fecha, con actualización automática del stock.
-- 📊 Panel de control con resumen general.
-
-`PHP 8.2` `Laravel 12` `MySQL` `Bootstrap 5` `DomPDF` `PhpSpreadsheet`
-
-> 🔒 Repositorio privado — código disponible a solicitud.
-
 ## 📫 Contacto
 
 ¿Tenés un proyecto o una propuesta? Escribime a través de GitHub.
